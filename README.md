@@ -31,7 +31,7 @@ A retro homebrew game inspired by Georges Méliès' classic silent film *A Trip 
 2. The game will automatically compile and boot in the built-in browser emulator.
 
 ### Option 2: Run in an Emulator
-1. Download the compiled ROM binary from the `bin/` folder (if available).
+1. Download the compiled ROM binary from the `bin/` folder 
 2. Open the file in a compatible emulator for your target console.
 
 ---
