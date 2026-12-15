@@ -38,8 +38,7 @@ A retro homebrew game inspired by Georges Méliès' classic silent film *A Trip 
 
 ## Project Structure
 
-* `atriptothemoon.c` – Main game logic, physics, graphics, and state management written in C.
-* `bin/` – Compiled ROM binaries.
+* `atriptothemoon.c.rom` – Main game logic, physics, graphics, and state management written in C then turned to rom.
 * `LICENSE` – Distributed under the **CC0-1.0** public domain license.
 
 ---
