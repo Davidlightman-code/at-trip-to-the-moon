@@ -10,6 +10,7 @@ A retro homebrew game inspired by Georges Méliès' classic silent film *A Trip 
 * **Retro Arcade Action:** Built from scratch in C for the Nes
 
 ---
+<img width="682" height="568" alt="Screenshot 2026-12-15 11 29 31 AM" src="https://github.com/user-attachments/assets/bddd0ef7-99f5-41b4-8793-b92414517054" />
 
 ## Controls
 
